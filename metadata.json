@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Freelance Invoice Generator & Tracker",
+  "description": "Create print-ready freelance invoices with live preview, line items, discounts, and tax, export crisp vector PDFs, and track Draft, Sent, and Paid statuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
