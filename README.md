@@ -78,7 +78,8 @@ A clean, print-ready freelance invoice generator and payment tracker built with 
 
 ## Security Notes
 
-- Firebase web configuration values (`apiKey`, `projectId`, etc.) are client identifiers intended to be public **when protected by strict security rules**.
+- `firebase-applet-config.json` is listed in `.gitignore` so personal project identifiers are not committed to GitHub. Copy `firebase-applet-config.example.json` locally when setting up your own project.
+- Even though Firebase web `apiKey` values are client identifiers (protected by `firestore.rules`), restrict your browser key in **Google Cloud Console → APIs & Services → Credentials** using HTTP referrer restrictions and API restrictions (Firebase Auth & Firestore only).
 - Review `firestore.rules` and `security_spec.md` before deploying to production or accepting external users.
 
 ## License
